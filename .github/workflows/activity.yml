@@ -20,6 +20,7 @@ jobs:
         run: python3 .github/scripts/activity.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TZ: Asia/Manila
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
