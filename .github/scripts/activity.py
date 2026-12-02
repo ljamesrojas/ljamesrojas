@@ -110,7 +110,7 @@ def render(days):
     s.p.append(f'<rect width="{W}" height="{H}" rx="{R}" fill="{C["bg"]}"/>')
     # header
     note = f"UPDATED {dt.date.today().strftime('%b %d, %Y').upper()}"
-    s.t(P, 60, "04", "pixel", 20, C["faint"])
+    s.t(P, 60, "03", "pixel", 20, C["faint"])
     s.t(P + 38, 60, "Activity", "sansm", 22, C["fg"], ls=-0.4)
     s.t(W - P, 58, note, "mono", 10.5, C["faint"], "end", ls=1.4)
     s.line(P + 38 + 92 + 20, 53.5, W - P - len(note) * 7.7 - 20)
